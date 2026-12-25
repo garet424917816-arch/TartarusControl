@@ -1,0 +1,629 @@
+{
+  "version": 4,
+  "generatedAt": "2026-08-15T00:00:00Z",
+  "device": {
+    "name": "Razer Tartarus V2",
+    "vendorId": 5426,
+    "productId": 555
+  },
+  "image": {
+    "file": "prd-3x.png",
+    "width": 1050,
+    "height": 1350
+  },
+  "layout": {
+    "width": 350.0,
+    "height": 450.0,
+    "deviceBox": {
+      "x": 22.3,
+      "y": 6.0,
+      "width": 319.3,
+      "height": 422.7
+    }
+  },
+  "regions": [
+    {
+      "name": "01",
+      "path": "M75.8,44l-29,3.5c-2.3,0.3-4,2.4-3.7,4.7l3.5,29.1c0.3,2.3,2.4,3.9,4.7,3.7l29-3.5c2.3-0.3,4-2.4,3.7-4.7l-3.5-29.1C80.2,45.4,78.1,43.8,75.8,44z"
+    },
+    {
+      "name": "02",
+      "path": "M114.8,32L85,34.6c-2.4,0.2-4.1,2.2-3.9,4.5l2.5,29.1c0.2,2.3,2.3,4,4.7,3.8l29.8-2.6c2.4-0.2,4.1-2.2,3.9-4.5l-2.5-29.1C119.3,33.5,117.2,31.8,114.8,32z"
+    },
+    {
+      "name": "03",
+      "path": "M156.8,27L127,29.3c-2.4,0.2-4.2,2.2-4,4.5l2.3,29.2c0.2,2.3,2.3,4,4.6,3.8l29.8-2.3c2.4-0.2,4.2-2.2,4-4.5l-2.3-29.2C161.3,28.6,159.2,26.8,156.8,27z"
+    },
+    {
+      "name": "04",
+      "path": "M199.6,25l-30.7,1.2c-2.2,0.1-4,1.9-3.9,4.1l1.2,29.9c0.1,2.2,2,3.9,4.2,3.8l30.7-1.2c2.2-0.1,4-1.9,3.9-4.1l-1.2-29.9C203.7,26.6,201.8,24.9,199.6,25z"
+    },
+    {
+      "name": "05",
+      "path": "M243,24h-30c-2.2,0-4,1.8-4,4v30c0,2.2,1.8,4,4,4h30c2.2,0,4-1.8,4-4V28C247,25.8,245.2,24,243,24z"
+    },
+    {
+      "name": "06",
+      "path": "M81.8,83l-29,3.5c-2.3,0.3-4,2.4-3.7,4.7l3.5,29.1c0.3,2.3,2.4,3.9,4.7,3.7l29-3.5c2.3-0.3,4-2.4,3.7-4.7l-3.5-29.1C86.2,84.4,84.1,82.8,81.8,83z"
+    },
+    {
+      "name": "07",
+      "path": "M119.9,70l-30,3.4c-2.4,0.3-4.1,2.3-3.9,4.6l4,28.9c0.3,2.3,2.4,3.9,4.8,3.7l29.3-3.3c2.4-0.3,4.1-2.3,3.9-4.6l-3.3-29C124.5,71.4,122.3,69.8,119.9,70z"
+    },
+    {
+      "name": "08",
+      "path": "M160.3,66l-29.5,2.9c-2.4,0.2-4.1,2.3-3.8,4.5l3,28.9c0.2,2.3,2.3,3.9,4.7,3.7l29.5-2.9c2.4-0.2,4.1-2.3,3.8-4.5l-3-28.9C164.8,67.5,162.7,65.8,160.3,66z"
+    },
+    {
+      "name": "09",
+      "path": "M202.6,64l-30.7,1.2c-2.2,0.1-4,1.9-3.9,4.2l1.2,29.8c0.1,2.2,2,3.9,4.2,3.8l30.7-1.2c2.2-0.1,4-1.9,3.9-4.2l-1.2-29.8C206.7,65.6,204.8,63.9,202.6,64z"
+    },
+    {
+      "name": "10",
+      "path": "M243,63h-30c-2.2,0-4,1.8-4,4v30c0,2.2,1.8,4,4,4h30c2.2,0,4-1.8,4-4V67C247,64.8,245.2,63,243,63z"
+    },
+    {
+      "name": "11",
+      "path": "M86,122l-28.3,3.5c-2.3,0.3-3.9,2.4-3.6,4.7l3.4,29.1c0.3,2.3,2.3,3.9,4.6,3.7l28.3-3.5c2.3-0.3,3.9-2.4,3.6-4.7l-3.4-29.1C90.3,123.4,88.2,121.8,86,122z"
+    },
+    {
+      "name": "12",
+      "path": "M124,109l-29.2,3.2c-2.3,0.3-4,2.3-3.8,4.5l3.9,28.6c0.3,2.2,2.4,3.8,4.7,3.6l28.6-3.5c2.3-0.3,4-2.3,3.8-4.5l-3.3-28.4C128.4,110.4,126.3,108.8,124,109z"
+    },
+    {
+      "name": "13",
+      "path": "M163.5,106l-28.6,2.1c-2.3,0.2-4,2.1-3.8,4.4l2.1,28.7c0.2,2.3,2.2,4,4.4,3.8l28.6-2.1c2.3-0.2,4-2.1,3.8-4.4l-2.1-28.7C167.7,107.5,165.8,105.8,163.5,106z"
+    },
+    {
+      "name": "14",
+      "path": "M203.7,103l-29.9,1.2c-2.2,0.1-3.9,1.9-3.8,4.1l1.2,29.9c0.1,2.2,1.9,3.9,4.1,3.8l29.9-1.2c2.2-0.1,3.9-1.9,3.8-4.1l-1.2-29.9C207.7,104.6,205.9,102.9,203.7,103z"
+    },
+    {
+      "name": "15",
+      "path": "M243,102h-30c-2.2,0-4,1.8-4,4v30c0,2.2,1.8,4,4,4h30c2.2,0,4-1.8,4-4v-30C247,103.8,245.2,102,243,102z"
+    },
+    {
+      "name": "16",
+      "path": "M91.3,161l-28.6,3.2c-2.3,0.3-3.9,2.3-3.7,4.7l3.1,29.4c0.2,2.3,2.3,4,4.6,3.7l28.6-3.2c2.3-0.3,3.9-2.3,3.7-4.7l-3.1-29.4C95.6,162.4,93.5,160.8,91.3,161z"
+    },
+    {
+      "name": "17",
+      "path": "M127.7,148l-28,2.5c-2.2,0.2-3.9,2.2-3.7,4.5l3.9,29.2c0.2,2.3,2.2,4,4.4,3.8l28-3.1c2.2-0.2,3.9-2.2,3.7-4.5l-3.9-28.6C131.9,149.5,129.9,147.8,127.7,148z"
+    },
+    {
+      "name": "18",
+      "path": "M166.3,144l-28.5,2.3c-2.3,0.2-4,2.2-3.8,4.5l2.3,29.3c0.2,2.3,2.2,4,4.4,3.9l28.5-2.3c2.3-0.2,4-2.2,3.8-4.5l-2.3-29.3C170.5,145.6,168.5,143.8,166.3,144z"
+    },
+    {
+      "name": "19",
+      "path": "M205.7,142l-29.9,1.2c-2.2,0.1-3.9,1.9-3.8,4.1l1.2,29.9c0.1,2.2,1.9,3.9,4.1,3.8l29.9-1.2c2.2-0.1,3.9-1.9,3.8-4.1l-1.2-29.9C209.7,143.6,207.9,141.9,205.7,142z"
+    },
+    {
+      "name": "20",
+      "path": "M264.3,298.4l16.1,24.8c2.6,4,8,5,11.8,2.1c6.3-4.7,15.6-11.9,23.4-19.2c7.7-7.2,15.8-15.5,21.1-21.1c3.3-3.5,3-9.1-0.6-12.2l-22.4-19.1c-2.9-2.5-7.1-2.4-10,0.1l-38.1,34.5C262.7,291,262.2,295.2,264.3,298.4z"
+    },
+    {
+      "name": "wheel",
+      "path": "M235.7,145.1c-8.6-0.8-16.2,5.7-17,14.4l-2.7,30.4c-0.8,8.7,5.6,16.4,14.2,17.1c8.6,0.8,16.2-5.7,17-14.4l2.7-30.4C250.7,153.5,244.3,145.8,235.7,145.1z"
+    },
+    {
+      "name": "dpad",
+      "path": "M324.2,217c-0.8-0.6-1.8-1.6-1.7-1.5c0.6-1.5,1.7-3.1,1.7-4.4c0-1.3-8-10.2-9.5-11.6c-1.5-1.3-4.3-2.5-5.8-2.5c-7.2,0-17.1,7.7-24.3,19.5c-8.7,14.4-10.1,29.5-3.1,33.8c2.3,1.4,11.9,3.7,12.9,3.7c1.1,0,4.4-2,5.7-2.3c0.6,0.7,3.9,1.9,4.9,1.9c0.9,0,3.2-0.6,3.2-0.6c4.4-1.6,9.5-6.3,13.5-12.7C327.7,230.3,328.7,220.3,324.2,217z"
+    },
+    {
+      "name": "thumb",
+      "path": "M294.7,188.1c0-0.1-0.1-0.2-0.2-0.4c-0.9-1.7-1.9-3.4-2.8-4c-3.4-2.3-9.7,1.5-14.4,8.5c-4.7,7-5.6,14.3-2.2,16.6c1,0.7,4,1.6,4.7,1.8c0.5,0.3,1,0.4,1.6,0.4c1.2,0,2.6-0.5,4.1-1.6c0.3-0.2,0.7-0.5,1-0.8c1.8-1.4,3.7-3.4,5.5-6.1c0.2-0.4,0.5-0.7,0.7-1.1C296.2,195.5,297.1,189.9,294.7,188.1z"
+    }
+  ],
+  "sidePanel": {
+    "wheelImage": "scroll-3x.png",
+    "dpadImage": "group-3x.png"
+  },
+  "keys": [
+    {
+      "name": "01",
+      "label": "01",
+      "group": "keypad",
+      "column": "left",
+      "type": "KEYBOARD",
+      "hint": "row 1, far left (large)",
+      "region": "01",
+      "trigger": {
+        "type": "key",
+        "keyCode": 18,
+        "flags": 65792
+      }
+    },
+    {
+      "name": "02",
+      "label": "02",
+      "group": "keypad",
+      "column": "left",
+      "type": "KEYBOARD",
+      "hint": "row 1, second from left",
+      "region": "02",
+      "trigger": {
+        "type": "key",
+        "keyCode": 19,
+        "flags": 65792
+      }
+    },
+    {
+      "name": "03",
+      "label": "03",
+      "group": "keypad",
+      "column": "left",
+      "type": "KEYBOARD",
+      "hint": "row 1, third",
+      "region": "03",
+      "trigger": {
+        "type": "key",
+        "keyCode": 20,
+        "flags": 65792
+      }
+    },
+    {
+      "name": "04",
+      "label": "04",
+      "group": "keypad",
+      "column": "left",
+      "type": "KEYBOARD",
+      "hint": "row 1, fourth",
+      "region": "04",
+      "trigger": {
+        "type": "key",
+        "keyCode": 21,
+        "flags": 65792
+      }
+    },
+    {
+      "name": "05",
+      "label": "05",
+      "group": "keypad",
+      "column": "left",
+      "type": "KEYBOARD",
+      "hint": "row 1, far right",
+      "region": "05",
+      "trigger": {
+        "type": "key",
+        "keyCode": 23,
+        "flags": 65792
+      }
+    },
+    {
+      "name": "06",
+      "label": "06",
+      "group": "keypad",
+      "column": "left",
+      "type": "KEYBOARD",
+      "hint": "row 2, far left (large)",
+      "region": "06",
+      "trigger": {
+        "type": "key",
+        "keyCode": 48,
+        "flags": 65792
+      }
+    },
+    {
+      "name": "07",
+      "label": "07",
+      "group": "keypad",
+      "column": "left",
+      "type": "KEYBOARD",
+      "hint": "row 2, second from left",
+      "region": "07",
+      "trigger": {
+        "type": "key",
+        "keyCode": 12,
+        "flags": 65792
+      }
+    },
+    {
+      "name": "08",
+      "label": "08",
+      "group": "keypad",
+      "column": "left",
+      "type": "KEYBOARD",
+      "hint": "row 2, third (marked ^)",
+      "region": "08",
+      "trigger": {
+        "type": "key",
+        "keyCode": 13,
+        "flags": 65792
+      }
+    },
+    {
+      "name": "09",
+      "label": "09",
+      "group": "keypad",
+      "column": "left",
+      "type": "KEYBOARD",
+      "hint": "row 2, fourth",
+      "region": "09",
+      "trigger": {
+        "type": "key",
+        "keyCode": 14,
+        "flags": 65792
+      }
+    },
+    {
+      "name": "10",
+      "label": "10",
+      "group": "keypad",
+      "column": "left",
+      "type": "KEYBOARD",
+      "hint": "row 2, far right",
+      "region": "10",
+      "trigger": {
+        "type": "key",
+        "keyCode": 15,
+        "flags": 65792
+      }
+    },
+    {
+      "name": "11",
+      "label": "11",
+      "group": "keypad",
+      "column": "right",
+      "type": "KEYBOARD",
+      "hint": "row 3, far left (large)",
+      "region": "11",
+      "trigger": {
+        "type": "modifier",
+        "keyCode": 57,
+        "flags": 65792
+      }
+    },
+    {
+      "name": "12",
+      "label": "12",
+      "group": "keypad",
+      "column": "right",
+      "type": "KEYBOARD",
+      "hint": "row 3, second from left (marked <)",
+      "region": "12",
+      "trigger": {
+        "type": "key",
+        "keyCode": 0,
+        "flags": 65792
+      }
+    },
+    {
+      "name": "13",
+      "label": "13",
+      "group": "keypad",
+      "column": "right",
+      "type": "KEYBOARD",
+      "hint": "row 3, third (marked v)",
+      "region": "13",
+      "trigger": {
+        "type": "key",
+        "keyCode": 1,
+        "flags": 65792
+      }
+    },
+    {
+      "name": "14",
+      "label": "14",
+      "group": "keypad",
+      "column": "right",
+      "type": "KEYBOARD",
+      "hint": "row 3, fourth (marked >)",
+      "region": "14",
+      "trigger": {
+        "type": "key",
+        "keyCode": 2,
+        "flags": 65792
+      }
+    },
+    {
+      "name": "15",
+      "label": "15",
+      "group": "keypad",
+      "column": "right",
+      "type": "KEYBOARD",
+      "hint": "row 3, far right",
+      "region": "15",
+      "trigger": {
+        "type": "key",
+        "keyCode": 3,
+        "flags": 65792
+      }
+    },
+    {
+      "name": "16",
+      "label": "16",
+      "group": "keypad",
+      "column": "right",
+      "type": "KEYBOARD",
+      "hint": "row 4, far left (large)",
+      "region": "16",
+      "trigger": {
+        "type": "modifier",
+        "keyCode": 56,
+        "flags": 196866
+      }
+    },
+    {
+      "name": "17",
+      "label": "17",
+      "group": "keypad",
+      "column": "right",
+      "type": "KEYBOARD",
+      "hint": "row 4, second from left",
+      "region": "17",
+      "trigger": {
+        "type": "key",
+        "keyCode": 6,
+        "flags": 65792
+      }
+    },
+    {
+      "name": "18",
+      "label": "18",
+      "group": "keypad",
+      "column": "right",
+      "type": "KEYBOARD",
+      "hint": "row 4, third",
+      "region": "18",
+      "trigger": {
+        "type": "key",
+        "keyCode": 7,
+        "flags": 65792
+      }
+    },
+    {
+      "name": "19",
+      "label": "19",
+      "group": "keypad",
+      "column": "right",
+      "type": "KEYBOARD",
+      "hint": "row 4, far right",
+      "region": "19",
+      "trigger": {
+        "type": "key",
+        "keyCode": 8,
+        "flags": 65792
+      }
+    },
+    {
+      "name": "20",
+      "label": "20",
+      "group": "keypad",
+      "column": "right",
+      "type": "KEYBOARD",
+      "hint": "LARGE key under the thumb",
+      "region": "20",
+      "trigger": {
+        "type": "key",
+        "keyCode": 49,
+        "flags": 65792
+      }
+    },
+    {
+      "name": "dpad-forward",
+      "label": "Forward",
+      "group": "dpad",
+      "column": "left",
+      "type": "KEYBOARD",
+      "hint": "D-pad AWAY from you (forward)",
+      "region": "dpad",
+      "slot": "up",
+      "trigger": {
+        "type": "key",
+        "keyCode": 126,
+        "flags": 10551552
+      }
+    },
+    {
+      "name": "dpad-back",
+      "label": "Back",
+      "group": "dpad",
+      "column": "left",
+      "type": "KEYBOARD",
+      "hint": "D-pad TOWARD you (back)",
+      "region": "dpad",
+      "slot": "down",
+      "trigger": {
+        "type": "key",
+        "keyCode": 125,
+        "flags": 10551552
+      }
+    },
+    {
+      "name": "dpad-left",
+      "label": "Left",
+      "group": "dpad",
+      "column": "right",
+      "type": "KEYBOARD",
+      "hint": "D-pad LEFT",
+      "region": "dpad",
+      "slot": "left",
+      "trigger": {
+        "type": "key",
+        "keyCode": 123,
+        "flags": 10551552
+      }
+    },
+    {
+      "name": "dpad-right",
+      "label": "Right",
+      "group": "dpad",
+      "column": "right",
+      "type": "KEYBOARD",
+      "hint": "D-pad RIGHT",
+      "region": "dpad",
+      "slot": "right",
+      "trigger": {
+        "type": "key",
+        "keyCode": 124,
+        "flags": 10551552
+      }
+    },
+    {
+      "name": "wheel-up",
+      "label": "Up",
+      "group": "other",
+      "column": "left",
+      "type": "MOUSE",
+      "hint": "scroll the wheel UP (away from you)",
+      "region": "wheel",
+      "slot": "up",
+      "trigger": {
+        "type": "wheel",
+        "direction": -1
+      }
+    },
+    {
+      "name": "wheel-down",
+      "label": "Down",
+      "group": "other",
+      "column": "right",
+      "type": "MOUSE",
+      "hint": "scroll the wheel DOWN (toward you)",
+      "region": "wheel",
+      "slot": "down",
+      "trigger": {
+        "type": "wheel",
+        "direction": 1
+      }
+    },
+    {
+      "name": "wheel-click",
+      "label": "Click",
+      "group": "other",
+      "column": "left",
+      "type": "MOUSE",
+      "hint": "wheel press",
+      "region": "wheel",
+      "slot": "click",
+      "trigger": {
+        "type": "mouseButton",
+        "buttonNumber": 2,
+        "hidButtonMask": 4,
+        "via": "mouseInterfaceSeize"
+      }
+    },
+    {
+      "name": "Thumb",
+      "label": "Thumb",
+      "group": "other",
+      "column": "right",
+      "type": "KEYBOARD",
+      "hint": "small ROUND button above the D-pad",
+      "region": "thumb",
+      "trigger": {
+        "type": "modifier",
+        "keyCode": 58,
+        "flags": 590112
+      }
+    }
+  ],
+  "leds": [
+    {
+      "name": "01",
+      "row": 0,
+      "column": 0
+    },
+    {
+      "name": "02",
+      "row": 0,
+      "column": 1
+    },
+    {
+      "name": "03",
+      "row": 0,
+      "column": 2
+    },
+    {
+      "name": "04",
+      "row": 0,
+      "column": 3
+    },
+    {
+      "name": "05",
+      "row": 0,
+      "column": 4
+    },
+    {
+      "name": "06",
+      "row": 1,
+      "column": 0
+    },
+    {
+      "name": "07",
+      "row": 1,
+      "column": 1
+    },
+    {
+      "name": "08",
+      "row": 1,
+      "column": 2
+    },
+    {
+      "name": "09",
+      "row": 1,
+      "column": 3
+    },
+    {
+      "name": "10",
+      "row": 1,
+      "column": 4
+    },
+    {
+      "name": "11",
+      "row": 2,
+      "column": 0
+    },
+    {
+      "name": "12",
+      "row": 2,
+      "column": 1
+    },
+    {
+      "name": "13",
+      "row": 2,
+      "column": 2
+    },
+    {
+      "name": "14",
+      "row": 2,
+      "column": 3
+    },
+    {
+      "name": "15",
+      "row": 2,
+      "column": 4
+    },
+    {
+      "name": "16",
+      "row": 3,
+      "column": 0
+    },
+    {
+      "name": "17",
+      "row": 3,
+      "column": 1
+    },
+    {
+      "name": "18",
+      "row": 3,
+      "column": 2
+    },
+    {
+      "name": "19",
+      "row": 3,
+      "column": 3
+    },
+    {
+      "name": "wheel",
+      "row": 3,
+      "column": 4
+    },
+    {
+      "name": "20",
+      "row": 3,
+      "column": 5
+    }
+  ]
+}
