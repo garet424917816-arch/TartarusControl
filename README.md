@@ -92,6 +92,10 @@ TARTARUS_SIGN_IDENTITY="My Certificate" ./Tools/build-app.sh
 
 Open an issue with your macOS version, the steps, and the relevant lines of `engine.log` from `~/Library/Application Support/TartarusControl`. The logs are written in Ukrainian and do not record what you type. They do contain profile names, and `activation.log` also contains the apps you switch to and window titles, so check a log before posting it.
 
+## Credits
+
+Made by Serhii Redkov with a lot of help from [Claude Code](https://claude.com/claude-code).
+
 ## License
 
 The source code is licensed under GPL-2.0, see [LICENSE](LICENSE). Some artwork belongs to Razer and is not covered by it, see [NOTICE.md](NOTICE.md).
